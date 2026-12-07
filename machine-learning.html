@@ -38,39 +38,14 @@
         <section class="approach-card">
             <h2>Reinforcement Learning</h2>
 
-            <p>
-                Reinforcement learning is primarily used when the surrounding environment is changing or the agent is learning through trial and error. The agent primarily learns by interacting with the environment. The agent is the main decision maker in this system. The environment is the main thing the agent interacts with. The current situation of the agent is represented by the initial state. From that state, the agent will decide its actions, which causes the environment to become a new state. The outcome of the actions will affect the reward the agent receives. The reward can be positive, negative, or neutral. After many trial-and-error interactions with the environment, the actions can determine a policy for the agent to follow.
-            </p>
+       <p>
+           Reinforcement learning is primarily used when the surrounding environment is changing or when an agent is learning through trial and error to refine its policy. The agent primarily learns by interacting with the environment. The agent is the main decision-maker in this system, while the environment is what the agent interacts with. The current situation of the agent is represented by the initial state. From that state, the agent decides on its actions, which cause the environment to transition into a new state. The outcome of these actions affects the reward the agent receives. The reward can be positive, negative, or neutral. After many trial-and-error interactions with the environment, the agent's actions can help determine a policy for it to follow. Specifically, reinforcement learning uses Q-learning, which is a value-based calculation that determines which action will maximize long-term rewards. A reference to Q-learning can be seen in previous homework involving the Wayve autonomous driving car. The Q-value is also used in this model to predict how beneficial a particular move, such as a steering or speed decision, will be and what its future consequences might be. Through this process, the actor takes certain actions, while the critic analyzes the reward received and the next step to determine how beneficial the action was.
+       </p>
 
-            <p>
-                A major reinforcement learning algorithm is Q-learning. Q-learning is a value-based reinforcement learning algorithm that learns the quality (the Q-value) of performing a certain action to maximize long-term rewards. This can be represented by using a Q-table, where rows represent states, the columns represent possible actions, and entries are numerical estimates of an action's quality for each state-action pair. What the Q-values estimate is the expected overall reward an agent could possibly get by taking a particular route.
-            </p>
-
-            <p>
-                Q(s,a) = Q(s,a) + [r + α max Q(s',a') - Q(s,a)]
-            </p>
-
-            <p>
-                Further elaborate with an example. Or add more later. Or explain equation later.
-            </p>
+          
         </section>
 
-        <!-- Evidence -->
-        <section class="approach-card">
-            <h2>Evidence</h2>
 
-            <p>
-                A simple example where reinforcement learning would be present is in self-driving cars. The learning-to-drive strategies would be the main aspect of where reinforcement learning is present to improve the safety and efficiency of driving. The main way a self-learning agent learns is that the car's state is the observation of the surrounding area via its cameras and sensors to capture information about the current environment. From there, the car can select the action it can take based on the car's current policy, such as steering or acceleration. Based on the outcome of these actions, the car will receive a positive or negative feedback reward for staying in the lane, avoiding collisions, or a negative reward for a near miss or a move that breaks traffic safety.
-            </p>
-
-            <p>
-                Such an example can be seen in the "Learning to Drive in a Day" article by Alex Kendall et al., in the processes of the reinforcement learning of the Wayve self-driving car. The agent uses camera images, vehicle speed, and steering information to navigate the environment.
-            </p>
-
-            <p>
-                The agent can take actions by adjusting the steering angle and speed set point. The reward function for this agent is based on the GPS tracking error and the information the agent receives, including forward speed, as well as an episode terminated when the vehicle does not comply with traffic laws. The policy that the autonomous driving car utilizes is the strategy it uses to steer and control its speed while staying within the lane. The policy for this agent was developed using Deep Deterministic Policy Gradient (DDPG).
-            </p>
-        </section>
 
         <!-- Supervised Learning -->
         <section class="approach-card">
@@ -81,9 +56,12 @@
 
         <!-- Unsupervised Learning -->
         <section class="approach-card">
-            <h2>Unsupervised Learning</h2>
+            <h2>Unsupervised learning occurs when no labels are provided for a task, and AI has to find its own structure. An unsupervised model learns primarily by using raw, unlabeled data and calculating distances, such as Euclidean distance, which measures the straight-line distance between two points, or Manhattan distance, which measures distance by adding up the gaps in each feature separately. Based on these calculations, the data forms clusters according to similarity. These calculations describe how similar points are within a cluster and help develop associations by identifying relationships between data points. Another common approach is agglomerative clustering, which builds clusters one merge at a time through inter-cluster distance, which measures the average distance between observations. These merges eventually form a clustering dendrogram.</h2>
 
-            <p>Coming soon!</p>
+            <p>
+Agglomerative clustering has been tested in healthcare to analyze unknown data and identify patterns. As detailed in the article 
+<a href="https://arxiv.org/pdf/1905.03083v1" target="_blank">"Appointment Scheduling Model in Healthcare Using Clustering Algorithms"</a> by Yousefi et al., the study investigates the use of both k-means and agglomerative clustering to determine patient priority instead of relying on hospital staff. In the study, 303 patients and 29 features were used. The study found that the k-means method worked best. It started with an algorithm that used two random group centers. Then, it measured how similar each patient was to each center, assigned each patient to the closest center, and recalculated the centers based on the patient groupings.
+</p>
         </section>
 
     </main>
