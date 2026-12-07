@@ -31,32 +31,35 @@
     </nav>
 
 
-    <!-- Main Content -->
-    <main class="approaches-container">
 
-        <!-- Reinforcement Learning -->
-        <section class="approach-card">
+    <main>
+
+    
+        <section>
             <h2>Reinforcement Learning</h2>
 
        <p>
            Reinforcement learning is primarily used when the surrounding environment is changing or when an agent is learning through trial and error to refine its policy. The agent primarily learns by interacting with the environment. The agent is the main decision-maker in this system, while the environment is what the agent interacts with. The current situation of the agent is represented by the initial state. From that state, the agent decides on its actions, which cause the environment to transition into a new state. The outcome of these actions affects the reward the agent receives. The reward can be positive, negative, or neutral. After many trial-and-error interactions with the environment, the agent's actions can help determine a policy for it to follow. Specifically, reinforcement learning uses Q-learning, which is a value-based calculation that determines which action will maximize long-term rewards. A reference to Q-learning can be seen in previous homework involving the Wayve autonomous driving car. The Q-value is also used in this model to predict how beneficial a particular move, such as a steering or speed decision, will be and what its future consequences might be. Through this process, the actor takes certain actions, while the critic analyzes the reward received and the next step to determine how beneficial the action was.
        </p>
 
-          
+        
         </section>
 
-
-
-        <!-- Supervised Learning -->
-        <section class="approach-card">
+        <section>
             <h2>Supervised Learning</h2>
 
-            <p>Coming soon!</p>
+            <p>
+                The main way a supervised learning model learns is through the use of labeled data, where each input is paired with a known correct output, called the target. This labeled association allows the model to learn the relationship between each input and its corresponding output, or the estimated or predicted value of the target. There are two main approaches to supervised learning: classification, which is used when the target is categorical and fixed, and regression, which is used when the target is continuous. Classification primarily utilizes decision trees, which divide data into categories through branches and leaves, while regression is used to calculate slopes using the equation (y = x \times w + b), where (w) represents the slope. This is based on gradient-based learning, which calculates the total error and adjusts weights and biases to reduce those errors. An example of this was seen during the SoundSort lab, where students had to create a line of best fit by adjusting the weights and biases of the regression model. This process can take a long time and requires continuous adjustments. The weight and bias are called the model's learnable parameters. They are the values the model adjusts to fit the data, and together, they determine exactly which line is drawn to best fit the data.
+            </p>
         </section>
 
-        <!-- Unsupervised Learning -->
-        <section class="approach-card">
-            <h2>Unsupervised learning occurs when no labels are provided for a task, and AI has to find its own structure. An unsupervised model learns primarily by using raw, unlabeled data and calculating distances, such as Euclidean distance, which measures the straight-line distance between two points, or Manhattan distance, which measures distance by adding up the gaps in each feature separately. Based on these calculations, the data forms clusters according to similarity. These calculations describe how similar points are within a cluster and help develop associations by identifying relationships between data points. Another common approach is agglomerative clustering, which builds clusters one merge at a time through inter-cluster distance, which measures the average distance between observations. These merges eventually form a clustering dendrogram.</h2>
+       
+        <section>
+            <h2>Unsupervised Learning</h2>
+
+        <p> 
+            Unsupervised learning occurs when no labels are provided for a task, and AI has to find its own structure. An unsupervised model learns primarily by using raw, unlabeled data and calculating distances, such as Euclidean distance, which measures the straight-line distance between two points, or Manhattan distance, which measures distance by adding up the gaps in each feature separately. Based on these calculations, the data forms clusters according to similarity. These calculations describe how similar points are within a cluster and help develop associations by identifying relationships between data points. Another common approach is agglomerative clustering, which builds clusters one merge at a time through inter-cluster distance, which measures the average distance between observations. These merges eventually form a clustering dendrogram.
+        </p>
 
             <p>
 Agglomerative clustering has been tested in healthcare to analyze unknown data and identify patterns. As detailed in the article 
