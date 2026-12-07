@@ -27,36 +27,42 @@
         <a href="credits.html">Credits</a>
     </nav>
 
-    <main>
-        
-<section>
-    <h2>Search</h2>
+    
+<main>
 
-    <p>
-        Search algorithms are methods used to explore possible paths or states to solve a search problem. They work by starting with a state space, which is the set of all possible states an agent can take. The initial state is where the agent begins, and it can take actions to move to new states. This involves a transition model, which defines the resulting state when an agent takes a specific action from a given state. DFS is an algorithm that explores a branch of the decision tree as far as possible before backtracking when it reaches a dead end. A simple example of this can be shown in this section's corresponding lab, where an AI agent needs to find a way out of a cave system that has multiple routes. The AI agent would go down a branch of a cave tunnel until there was nowhere to go, then turn back to the start to try a different route until it finds a route to the exit. BFS uses a search strategy that searches the decision tree layer by layer, exploring each node until the goal is reached. A simple example of this can be seen in this section's corresponding lab, where an AI agent explores cave routes. The agent would go layer by layer through each node of the route map until it finds the ideal way out. A* is an optimal search algorithm that finds the shortest and most cost-effective path based on risks and errors. A* primarily functions using the equation f(n) = g(n) + h(n) to estimate the path cost. The g(n) accounts for the exact path cost from the start node to the "n" node, while the h(n) accounts for the heuristic estimate from the "n" node to the goal node.
-     <p>
- <h2>Intellgent Behavior (search) </h2>
-    <p>
-        Search models exhibit intelligent behavior by going through a decision-making process and exploring different paths before taking action. The homework that supports this is the evidence in the article “An Efficient Approach for Web Indexing of Big Data through Hyperlinks in Web Crawling” by R. Suganya Devi, D. Manjula, and R. K. Siddharth. The web crawler utilizes DFS, which requires it to find a specific page and follow hyperlinks to other pages to see where they lead. This fulfills the search problem of collecting information by exploring webpages and determining whether a specific webpage fulfills the search problem. This demonstrates intelligent behavior by the web crawler coming to the conclusion that a specific webpage contains the information needed to fulfill the search problem. This demonstrates decision-making behavior and an aptitude for problem-solving.
-    </p>
-     
-</section>
-        
+    <section>
+        <h2>Search</h2>
 
-<section>
-    <h2>Adversarial Search</h2>
+        <p>
+            Search algorithms are methods used to explore possible paths or states to solve a search problem. They work by starting with a state space, which is the set of all possible states an agent can take. The initial state is where the agent begins, and it can take actions to move to new states. This involves a transition model, which defines the resulting state when an agent takes a specific action from a given state. DFS is an algorithm that explores a branch of the decision tree as far as possible before backtracking when it reaches a dead end. A simple example of this can be shown in this section's corresponding lab, where an AI agent needs to find a way out of a cave system that has multiple routes. The AI agent would go down a branch of a cave tunnel until there was nowhere to go, then turn back to the start to try a different route until it finds a route to the exit. BFS uses a search strategy that searches the decision tree layer by layer, exploring each node until the goal is reached. A simple example of this can be seen in this section's corresponding lab, where an AI agent explores cave routes. The agent would go layer by layer through each node of the route map until it finds the ideal way out. A* is an optimal search algorithm that finds the shortest and most cost-effective path based on risks and errors. A* primarily functions using the equation f(n) = g(n) + h(n) to estimate the path cost. The g(n) accounts for the exact path cost from the start node to the "n" node, while the h(n) accounts for the heuristic estimate from the "n" node to the goal node.
+        </p>
 
-    <p>
-        Adversarial search is a decision-making framework used when there are multiple AI agents who have conflicting goals. What this entails for the agents is that the initial states for both agents are the starting points, and the actions are the legal moves each AI agent can make. As the agent plays throughout the game, it will assign values to the terminal states of win, loss, or draw until the game is finished. How adversarial search works is that, in a typical two-player game, the Max node represents the AI's turn and tries to maximize its score, while a Min node represents the opponent's turn and tries to minimize the score. A common algorithm used for this model is alpha-beta pruning. Alpha-beta pruning utilizes a game tree, evaluating each branch to choose the move that maximizes the AI's outcome. Alpha-beta pruning is an optimization of Minimax that skips branches that don't matter to the final decision.
-     <p>
-    <h2>Intellgent Behavior (Adversarial) </h2>
-    <p>
-Adversarial search demonstrates intelligent behavior by anticipating possible moves of an opponent through strategic foresight, conflict resolution, and decision-making to determine what will best benefit the goal. An example of this can be seen in using adversarial search for AI planning patrols against poaching. An article that implements this is the idea of 
-<a href="https://teamcore.seas.harvard.edu/research-paws-protection-assistant-wildlife-security/" target="_blank">“PAWS: Protection Assistant for Wildlife Security”</a> by Harvard University. Protection Assistant for Wildlife Security (PAWS) is an AI developed to create risk maps and suggest patrols for rangers. PAWS operates on the algorithm MIRROR, which calculates min-max regret-optimal policies using reinforcement learning, while traditional min-max algorithms are used to maximize rewards, which tend to be overly conservative. What this does is create two plays between a patrol planner and nature in a zero-sum game. However, there are infinite actions for both the agent and nature to take, so PAWS uses the double oracle approach, which demonstrates an iterative approach that allows for large strategy spaces. What this means is that the agent oracle takes the input from nature and finds an objective to minimize regret subject to nature, as another way to maximize rewards for nature. This shows the intelligent behavior of adversarial search through suggested policies and ranger patrols that anticipate future poacher routes through decision-making.
-</p>
-     
-</section>
-    </main>
+        <h2>Intelligent Behavior (Search)</h2>
+
+        <p>
+            Search models exhibit intelligent behavior by going through a decision-making process and exploring different paths before taking action. The homework that supports this is the evidence in the article “An Efficient Approach for Web Indexing of Big Data through Hyperlinks in Web Crawling” by R. Suganya Devi, D. Manjula, and R. K. Siddharth. The web crawler utilizes DFS, which requires it to find a specific page and follow hyperlinks to other pages to see where they lead. This fulfills the search problem of collecting information by exploring webpages and determining whether a specific webpage fulfills the search problem. This demonstrates intelligent behavior by the web crawler coming to the conclusion that a specific webpage contains the information needed to fulfill the search problem. This demonstrates decision-making behavior and an aptitude for problem-solving.
+        </p>
+
+    </section>
+
+    <section>
+        <h2>Adversarial Search</h2>
+
+        <p>
+            Adversarial search is a decision-making framework used when there are multiple AI agents who have conflicting goals. What this entails for the agents is that the initial states for both agents are the starting points, and the actions are the legal moves each AI agent can make. As the agent plays throughout the game, it will assign values to the terminal states of win, loss, or draw until the game is finished. How adversarial search works is that, in a typical two-player game, the Max node represents the AI's turn and tries to maximize its score, while a Min node represents the opponent's turn and tries to minimize the score. A common algorithm used for this model is alpha-beta pruning. Alpha-beta pruning utilizes a game tree, evaluating each branch to choose the move that maximizes the AI's outcome. Alpha-beta pruning is an optimization of Minimax that skips branches that don't matter to the final decision.
+        </p>
+
+        <h2>Intelligent Behavior (Adversarial)</h2>
+
+        <p>
+            Adversarial search demonstrates intelligent behavior by anticipating possible moves of an opponent through strategic foresight, conflict resolution, and decision-making to determine what will best benefit the goal. An example of this can be seen in using adversarial search for AI planning patrols against poaching. An article that implements this is the idea of 
+            <a href="https://teamcore.seas.harvard.edu/research-paws-protection-assistant-wildlife-security/" target="_blank">“PAWS: Protection Assistant for Wildlife Security”</a> by Harvard University. Protection Assistant for Wildlife Security (PAWS) is an AI developed to create risk maps and suggest patrols for rangers. PAWS operates on the algorithm MIRROR, which calculates min-max regret-optimal policies using reinforcement learning, while traditional min-max algorithms are used to maximize rewards, which tend to be overly conservative. What this does is create two plays between a patrol planner and nature in a zero-sum game. However, there are infinite actions for both the agent and nature to take, so PAWS uses the double oracle approach, which demonstrates an iterative approach that allows for large strategy spaces. What this means is that the agent oracle takes the input from nature and finds an objective to minimize regret subject to nature, as another way to maximize rewards for nature. This shows the intelligent behavior of adversarial search through suggested policies and ranger patrols that anticipate future poacher routes through decision-making.
+        </p>
+
+    </section>
+
+</main>
+
 
     <footer>
         <p>&copy; 2026 Alina | All About AI</p>
